@@ -1,0 +1,16 @@
+{
+  "model": "ollama:llama3.2:3b",
+  "case": "swerve",
+  "runs": 3,
+  "rounds": 1,
+  "speeches": 24,
+  "trial_seconds_median": 26.66,
+  "speech_seconds_median": 3.39,
+  "speech_seconds_max": 119.59,
+  "tokens_per_second_median": 68.19,
+  "machine": {
+    "system": "Windows",
+    "cpu": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+    "cpus": 24
+  }
+}

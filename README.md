@@ -61,10 +61,27 @@ or `COURTROOM_MODEL=ollama:<name>` for the server. `--model scripted` runs witho
 The web page polls the server while the agents speak, shows the jury buttons when the graph
 pauses, and keeps a count of every verdict given on this computer in `data/verdicts.jsonl`.
 
-## Model and speed: not measured yet
+## Model and speed
 
-The model download site was not reachable from the machine where this was built, so **no real
-model has been run yet** and this README states no model speed. To measure it on your computer:
+The model download site was not reachable from the machine where this was built, so the first
+version ran no real model. On a laptop on 2026-12-11 it ran with **llama3.2:3b** (Meta's Llama 3.2,
+3B, already on that laptop; `qwen2.5:1.5b` was not downloaded) through Ollama 0.40.18 on its
+graphics card (RTX 5090 Laptop), with `python tools/see_it_run.py`:
+
+| | |
+|---|---|
+| `courtroom.bench`, 3 trials of The Swerve, 1 rebuttal round | 24 speeches, median 3.39 s per speech, 26.7 s per trial, 68 tokens per second (Ollama's own count) |
+| Slowest speech | 119.6 s, most likely the first one, which also loads the model (the bench file does not separate it) |
+| The page in Chrome | a whole trial with the model, the jury's verdict and the judge's closing; 6 of 6 checks |
+
+Caveats: another program was using the graphics card heavily during the run (17.5 GB and 97% load
+before the model was loaded), so these times are from a shared card. The 3B model went over the
+120-word limit in every counsel speech of the trial shown below (152 to 189 words), so the judge
+cut each one; a larger model may keep to it.
+
+![A whole trial with llama3.2:3b, closed by the judge](bench-results/trial-closed.png)
+
+To measure it on your computer:
 
 ```bash
 .venv/bin/python -m courtroom.bench --model ollama:qwen2.5:1.5b --runs 3
@@ -89,7 +106,9 @@ output.
 ```
 
 Measured on the build machine (4 CPUs): **30 tests passed**, **6 page checks passed**, all checks
-in **7 s**. They cover:
+in **7 s**. On the laptop in Docker (`tools/Dockerfile.check`: Python 3.13, Node 24, 4 CPUs) the same
+30 tests and 6 page checks passed in 6 s; GitHub Actions runs them with `tools/see_it_run.py --checks-only`.
+They cover:
 
 - the turn schedule, the order of speakers and the pause for the jury for 0 to 4 rounds;
 - resuming with a verdict, a wrong verdict being asked again, and the judge's closing;
