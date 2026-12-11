@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Courtroom</title>
+<link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+<header>
+  <h1>Courtroom</h1>
+  <span id="mode" class="badge">Loading...</span>
+</header>
+<main>
+  <section id="setup" class="panel">
+    <label>Case <select id="case"></select></label>
+    <div id="caseinfo"></div>
+    <div class="row">
+      <label>Rebuttal rounds <input id="rounds" type="number" min="0" max="4" value="1"></label>
+      <label id="modelLabel">Model <input id="model" type="text" size="26"></label>
+      <button id="start" class="primary">Start the trial</button>
+    </div>
+  </section>
+  <section id="transcript" aria-live="polite"></section>
+  <section id="jury" class="panel hidden">
+    <h2>You are the jury</h2>
+    <p id="question"></p>
+    <div id="options" class="row"></div>
+    <label>Your reason (optional, the judge will hear it)
+      <textarea id="reason" rows="2" maxlength="500"></textarea></label>
+  </section>
+  <section id="after" class="panel hidden">
+    <p id="stats"></p>
+    <button id="again">Try another case</button>
+  </section>
+  <p id="error" class="error hidden"></p>
+</main>
+<script src="static/app.js"></script>
+</body>
+</html>

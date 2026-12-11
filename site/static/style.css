@@ -1,0 +1,28 @@
+:root { --bg: #14161c; --panel: #1e222b; --text: #e8eaed; --muted: #9aa0a6; --line: #333a46;
+        --pros: #e57373; --def: #64b5f6; --judge: #d4b45a; --jury: #81c784; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.5 system-ui, sans-serif; background: var(--bg); color: var(--text); }
+header { display: flex; gap: 12px; align-items: center; padding: 12px 20px; border-bottom: 1px solid var(--line); }
+h1 { font-size: 20px; margin: 0; }
+.badge { font-size: 13px; color: var(--muted); border: 1px solid var(--line); border-radius: 12px; padding: 2px 10px; }
+main { max-width: 820px; margin: 0 auto; padding: 16px; }
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; margin: 12px 0; }
+.row { display: flex; gap: 12px; flex-wrap: wrap; align-items: end; margin-top: 10px; }
+label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: var(--muted); }
+select, input, textarea { background: #11141a; color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: 6px 8px; font: inherit; }
+button { background: #2a303a; color: var(--text); border: 1px solid #3c4452; border-radius: 6px; padding: 8px 14px; font: inherit; cursor: pointer; }
+button.primary { background: #3b5bdb; border-color: #3b5bdb; }
+button:disabled { opacity: .5; cursor: default; }
+#caseinfo { font-size: 14px; color: var(--muted); margin-top: 8px; }
+#caseinfo ul { margin: 6px 0 0 18px; padding: 0; }
+.entry { border-left: 4px solid var(--line); padding: 8px 12px; margin: 10px 0; background: var(--panel); border-radius: 0 8px 8px 0; }
+.entry .who { font-weight: 600; font-size: 14px; }
+.entry .meta { font-size: 12px; color: var(--muted); margin-left: 8px; font-weight: 400; }
+.entry.prosecutor { border-color: var(--pros); } .entry.prosecutor .who { color: var(--pros); }
+.entry.defender { border-color: var(--def); } .entry.defender .who { color: var(--def); }
+.entry.judge { border-color: var(--judge); } .entry.judge .who { color: var(--judge); }
+.entry.jury { border-color: var(--jury); } .entry.jury .who { color: var(--jury); }
+.entry.ruling { font-style: italic; }
+.hidden { display: none; }
+.error { color: #ff8a80; }
+.waiting { color: var(--muted); font-size: 14px; }

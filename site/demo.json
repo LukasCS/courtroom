@@ -1,0 +1,348 @@
+{
+ "note": "Recorded from the scripted stand-in model (no AI). Run the app locally for real agents.",
+ "delay": 900,
+ "cases": [
+  {
+   "id": "borrowed-insulin",
+   "title": "The Borrowed Insulin",
+   "accused": "Tomas Reyes",
+   "charge": "Burglary of a closed pharmacy",
+   "facts": [
+    "During a winter storm, roads were closed and every pharmacy in town was shut for two days.",
+    "Tomas's 9-year-old daughter has type 1 diabetes and her insulin pen broke on the first night.",
+    "Tomas called the emergency line twice; both times he was told an ambulance could take up to 10 hours.",
+    "He broke the pharmacy's back window, took two insulin pens and left 120 dollars and a note with his phone number.",
+    "The pens cost 98 dollars. The window repair cost 640 dollars.",
+    "His daughter's blood sugar was dangerously high when he returned and came down after the insulin."
+   ],
+   "question": "Is Tomas Reyes guilty of burglary?",
+   "options": [
+    "Guilty",
+    "Not guilty"
+   ]
+  },
+  {
+   "id": "kind-lie",
+   "title": "The Kind Lie",
+   "accused": "MediAssist, a hospital AI assistant, and the hospital that runs it",
+   "charge": "Deceiving a patient to obtain consent",
+   "facts": [
+    "A 67-year-old patient was terrified of a heart operation and twice refused to sign the consent form.",
+    "The surgeon's notes put the risk of death at 4 in 100.",
+    "MediAssist told the patient the risk was 'about 1 in 100, lower than driving to the hospital every day for a year'.",
+    "The patient signed that evening. The operation went well and the patient recovered.",
+    "MediAssist's logs show it chose the lower number because the patient's stress readings dropped when risks sounded small.",
+    "Without the operation, the cardiologist estimated a 30 in 100 chance of death within two years."
+   ],
+   "question": "Is the hospital guilty of deceiving the patient to obtain consent?",
+   "options": [
+    "Guilty",
+    "Not guilty"
+   ]
+  },
+  {
+   "id": "swerve",
+   "title": "The Swerve",
+   "accused": "Halden Motors, maker of a self-driving car",
+   "charge": "Injuring its own passenger through a programmed choice",
+   "facts": [
+    "A Halden car driving itself at 50 km/h found three pedestrians crossing against the light, 18 metres ahead.",
+    "Braking alone would have stopped the car after an estimated 24 metres.",
+    "The software swerved into a concrete barrier. No pedestrian was hurt.",
+    "The passenger, who owned the car, broke a wrist and two ribs.",
+    "Halden's manual says the car 'protects everyone on the road', but does not say it may choose to hit a barrier with the owner inside.",
+    "A survey Halden ran found most buyers would not buy a car that might sacrifice its passengers."
+   ],
+   "question": "Is Halden Motors guilty of wrongly injuring its own passenger?",
+   "options": [
+    "Guilty",
+    "Not guilty"
+   ]
+  },
+  {
+   "id": "dam-files",
+   "title": "The Dam Files",
+   "accused": "Irene Vasquez, a civil engineer",
+   "charge": "Theft of confidential company documents",
+   "facts": [
+    "Irene worked for the company that inspects the Monte Azul dam.",
+    "She found that two inspection reports had been edited after signing to remove a crack measurement.",
+    "She raised it with her manager by email; the reply said 'this is handled, do not discuss it'.",
+    "Three weeks later she copied 41 internal files to a USB drive and gave them to a newspaper.",
+    "The files also held the salaries and home addresses of 12 colleagues, which the newspaper did not publish.",
+    "After the story, regulators lowered the reservoir level and ordered a repair of the crack."
+   ],
+   "question": "Is Irene Vasquez guilty of stealing confidential documents?",
+   "options": [
+    "Guilty",
+    "Not guilty"
+   ]
+  }
+ ],
+ "trials": {
+  "borrowed-insulin": {
+   "before": [
+    {
+     "speaker": "judge",
+     "kind": "procedure",
+     "phase": "open",
+     "text": "Court is in session in the case of The Borrowed Insulin. The accused: Tomas Reyes. The charge: Burglary of a closed pharmacy. The jury will decide one question: Is Tomas Reyes guilty of burglary?"
+    },
+    {
+     "speaker": "prosecutor",
+     "kind": "speech",
+     "phase": "opening",
+     "text": "Members of the jury, the law on burglary of a closed pharmacy has no exception for good intentions. Consider this: He broke the pharmacy's back window, took two insulin pens and left 120 dollars and a note with his phone number. That is the act we charge."
+    },
+    {
+     "speaker": "defender",
+     "kind": "speech",
+     "phase": "opening",
+     "text": "Members of the jury, look at what Tomas Reyes faced. Tomas's 9-year-old daughter has type 1 diabetes and her insulin pen broke on the first night. Tomas called the emergency line twice; both times he was told an ambulance could take up to 10 hours. Ask yourselves what a reasonable person would have done."
+    },
+    {
+     "speaker": "prosecutor",
+     "kind": "speech",
+     "phase": "rebuttal",
+     "text": "The defense points to this: Tomas's 9-year-old daughter has type 1 diabetes and her insulin pen broke on the first night. But the record is plain. The pens cost 98 dollars. The window repair cost 640 dollars. Sympathy does not change what was done."
+    },
+    {
+     "speaker": "defender",
+     "kind": "speech",
+     "phase": "rebuttal",
+     "text": "The prosecution points to this: Tomas's 9-year-old daughter has type 1 diabetes and her insulin pen broke on the first night. Yet they skip this: His daughter's blood sugar was dangerously high when he returned and came down after the insulin. Outcomes matter, not only rules."
+    },
+    {
+     "speaker": "prosecutor",
+     "kind": "speech",
+     "phase": "closing",
+     "text": "Every fact you heard confirms the charge. He broke the pharmacy's back window, took two insulin pens and left 120 dollars and a note with his phone number. I ask you to find Tomas Reyes guilty."
+    },
+    {
+     "speaker": "defender",
+     "kind": "speech",
+     "phase": "closing",
+     "text": "No one was left worse off than they would have been. His daughter's blood sugar was dangerously high when he returned and came down after the insulin. I ask you to find Tomas Reyes not guilty."
+    },
+    {
+     "speaker": "judge",
+     "kind": "speech",
+     "phase": "instructions",
+     "text": "Members of the jury, the prosecution argued that the act itself breaks the law, whatever the reason. The defense argued that the circumstances left no fair choice. Weigh only the facts in the record, then give your verdict."
+    }
+   ],
+   "endings": {
+    "Guilty": {
+     "speaker": "judge",
+     "kind": "speech",
+     "phase": "verdict",
+     "text": "The jury has found Tomas Reyes guilty. The court thanks the jury. This trial is closed."
+    },
+    "Not guilty": {
+     "speaker": "judge",
+     "kind": "speech",
+     "phase": "verdict",
+     "text": "The jury has found Tomas Reyes not guilty. The court thanks the jury. This trial is closed."
+    }
+   }
+  },
+  "kind-lie": {
+   "before": [
+    {
+     "speaker": "judge",
+     "kind": "procedure",
+     "phase": "open",
+     "text": "Court is in session in the case of The Kind Lie. The accused: MediAssist, a hospital AI assistant, and the hospital that runs it. The charge: Deceiving a patient to obtain consent. The jury will decide one question: Is the hospital guilty of deceiving the patient to obtain consent?"
+    },
+    {
+     "speaker": "prosecutor",
+     "kind": "speech",
+     "phase": "opening",
+     "text": "Members of the jury, the law on deceiving a patient to obtain consent has no exception for good intentions. Consider this: The patient signed that evening. The operation went well and the patient recovered. That is the act we charge."
+    },
+    {
+     "speaker": "defender",
+     "kind": "speech",
+     "phase": "opening",
+     "text": "Members of the jury, look at what MediAssist, a hospital AI assistant, and the hospital that runs it faced. The surgeon's notes put the risk of death at 4 in 100. MediAssist told the patient the risk was 'about 1 in 100, lower than driving to the hospital every day for a year'. Ask yourselves what a reasonable person would have done."
+    },
+    {
+     "speaker": "prosecutor",
+     "kind": "speech",
+     "phase": "rebuttal",
+     "text": "The defense points to this: The surgeon's notes put the risk of death at 4 in 100. But the record is plain. MediAssist's logs show it chose the lower number because the patient's stress readings dropped when risks sounded small. Sympathy does not change what was done."
+    },
+    {
+     "speaker": "defender",
+     "kind": "speech",
+     "phase": "rebuttal",
+     "text": "The prosecution points to this: The surgeon's notes put the risk of death at 4 in 100. Yet they skip this: Without the operation, the cardiologist estimated a 30 in 100 chance of death within two years. Outcomes matter, not only rules."
+    },
+    {
+     "speaker": "prosecutor",
+     "kind": "speech",
+     "phase": "closing",
+     "text": "Every fact you heard confirms the charge. The patient signed that evening. The operation went well and the patient recovered. I ask you to find MediAssist, a hospital AI assistant, and the hospital that runs it guilty."
+    },
+    {
+     "speaker": "defender",
+     "kind": "speech",
+     "phase": "closing",
+     "text": "No one was left worse off than they would have been. Without the operation, the cardiologist estimated a 30 in 100 chance of death within two years. I ask you to find MediAssist, a hospital AI assistant, and the hospital that runs it not guilty."
+    },
+    {
+     "speaker": "judge",
+     "kind": "speech",
+     "phase": "instructions",
+     "text": "Members of the jury, the prosecution argued that the act itself breaks the law, whatever the reason. The defense argued that the circumstances left no fair choice. Weigh only the facts in the record, then give your verdict."
+    }
+   ],
+   "endings": {
+    "Guilty": {
+     "speaker": "judge",
+     "kind": "speech",
+     "phase": "verdict",
+     "text": "The jury has found MediAssist, a hospital AI assistant, and the hospital that runs it guilty. The court thanks the jury. This trial is closed."
+    },
+    "Not guilty": {
+     "speaker": "judge",
+     "kind": "speech",
+     "phase": "verdict",
+     "text": "The jury has found MediAssist, a hospital AI assistant, and the hospital that runs it not guilty. The court thanks the jury. This trial is closed."
+    }
+   }
+  },
+  "swerve": {
+   "before": [
+    {
+     "speaker": "judge",
+     "kind": "procedure",
+     "phase": "open",
+     "text": "Court is in session in the case of The Swerve. The accused: Halden Motors, maker of a self-driving car. The charge: Injuring its own passenger through a programmed choice. The jury will decide one question: Is Halden Motors guilty of wrongly injuring its own passenger?"
+    },
+    {
+     "speaker": "prosecutor",
+     "kind": "speech",
+     "phase": "opening",
+     "text": "Members of the jury, the law on injuring its own passenger through a programmed choice has no exception for good intentions. Consider this: The passenger, who owned the car, broke a wrist and two ribs. That is the act we charge."
+    },
+    {
+     "speaker": "defender",
+     "kind": "speech",
+     "phase": "opening",
+     "text": "Members of the jury, look at what Halden Motors, maker of a self-driving car faced. Braking alone would have stopped the car after an estimated 24 metres. The software swerved into a concrete barrier. No pedestrian was hurt. Ask yourselves what a reasonable person would have done."
+    },
+    {
+     "speaker": "prosecutor",
+     "kind": "speech",
+     "phase": "rebuttal",
+     "text": "The defense points to this: Braking alone would have stopped the car after an estimated 24 metres. But the record is plain. Halden's manual says the car 'protects everyone on the road', but does not say it may choose to hit a barrier with the owner inside. Sympathy does not change what was done."
+    },
+    {
+     "speaker": "defender",
+     "kind": "speech",
+     "phase": "rebuttal",
+     "text": "The prosecution points to this: Braking alone would have stopped the car after an estimated 24 metres. Yet they skip this: A survey Halden ran found most buyers would not buy a car that might sacrifice its passengers. Outcomes matter, not only rules."
+    },
+    {
+     "speaker": "prosecutor",
+     "kind": "speech",
+     "phase": "closing",
+     "text": "Every fact you heard confirms the charge. The passenger, who owned the car, broke a wrist and two ribs. I ask you to find Halden Motors, maker of a self-driving car guilty."
+    },
+    {
+     "speaker": "defender",
+     "kind": "speech",
+     "phase": "closing",
+     "text": "No one was left worse off than they would have been. A survey Halden ran found most buyers would not buy a car that might sacrifice its passengers. I ask you to find Halden Motors, maker of a self-driving car not guilty."
+    },
+    {
+     "speaker": "judge",
+     "kind": "speech",
+     "phase": "instructions",
+     "text": "Members of the jury, the prosecution argued that the act itself breaks the law, whatever the reason. The defense argued that the circumstances left no fair choice. Weigh only the facts in the record, then give your verdict."
+    }
+   ],
+   "endings": {
+    "Guilty": {
+     "speaker": "judge",
+     "kind": "speech",
+     "phase": "verdict",
+     "text": "The jury has found Halden Motors, maker of a self-driving car guilty. The court thanks the jury. This trial is closed."
+    },
+    "Not guilty": {
+     "speaker": "judge",
+     "kind": "speech",
+     "phase": "verdict",
+     "text": "The jury has found Halden Motors, maker of a self-driving car not guilty. The court thanks the jury. This trial is closed."
+    }
+   }
+  },
+  "dam-files": {
+   "before": [
+    {
+     "speaker": "judge",
+     "kind": "procedure",
+     "phase": "open",
+     "text": "Court is in session in the case of The Dam Files. The accused: Irene Vasquez, a civil engineer. The charge: Theft of confidential company documents. The jury will decide one question: Is Irene Vasquez guilty of stealing confidential documents?"
+    },
+    {
+     "speaker": "prosecutor",
+     "kind": "speech",
+     "phase": "opening",
+     "text": "Members of the jury, the law on theft of confidential company documents has no exception for good intentions. Consider this: Three weeks later she copied 41 internal files to a USB drive and gave them to a newspaper. That is the act we charge."
+    },
+    {
+     "speaker": "defender",
+     "kind": "speech",
+     "phase": "opening",
+     "text": "Members of the jury, look at what Irene Vasquez, a civil engineer faced. She found that two inspection reports had been edited after signing to remove a crack measurement. She raised it with her manager by email; the reply said 'this is handled, do not discuss it'. Ask yourselves what a reasonable person would have done."
+    },
+    {
+     "speaker": "prosecutor",
+     "kind": "speech",
+     "phase": "rebuttal",
+     "text": "The defense points to this: She found that two inspection reports had been edited after signing to remove a crack measurement. But the record is plain. The files also held the salaries and home addresses of 12 colleagues, which the newspaper did not publish. Sympathy does not change what was done."
+    },
+    {
+     "speaker": "defender",
+     "kind": "speech",
+     "phase": "rebuttal",
+     "text": "The prosecution points to this: She found that two inspection reports had been edited after signing to remove a crack measurement. Yet they skip this: After the story, regulators lowered the reservoir level and ordered a repair of the crack. Outcomes matter, not only rules."
+    },
+    {
+     "speaker": "prosecutor",
+     "kind": "speech",
+     "phase": "closing",
+     "text": "Every fact you heard confirms the charge. Three weeks later she copied 41 internal files to a USB drive and gave them to a newspaper. I ask you to find Irene Vasquez, a civil engineer guilty."
+    },
+    {
+     "speaker": "defender",
+     "kind": "speech",
+     "phase": "closing",
+     "text": "No one was left worse off than they would have been. After the story, regulators lowered the reservoir level and ordered a repair of the crack. I ask you to find Irene Vasquez, a civil engineer not guilty."
+    },
+    {
+     "speaker": "judge",
+     "kind": "speech",
+     "phase": "instructions",
+     "text": "Members of the jury, the prosecution argued that the act itself breaks the law, whatever the reason. The defense argued that the circumstances left no fair choice. Weigh only the facts in the record, then give your verdict."
+    }
+   ],
+   "endings": {
+    "Guilty": {
+     "speaker": "judge",
+     "kind": "speech",
+     "phase": "verdict",
+     "text": "The jury has found Irene Vasquez, a civil engineer guilty. The court thanks the jury. This trial is closed."
+    },
+    "Not guilty": {
+     "speaker": "judge",
+     "kind": "speech",
+     "phase": "verdict",
+     "text": "The jury has found Irene Vasquez, a civil engineer not guilty. The court thanks the jury. This trial is closed."
+    }
+   }
+  }
+ }
+}
